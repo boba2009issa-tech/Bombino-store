@@ -1,0 +1,80 @@
+body{
+    background-color: #004144;
+    margin: 0;
+    font-family: monospace;
+}   
+
+.navbar{
+    background-color: #009199;
+    color: aqua;
+    font-family: monospace;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 10px;
+    padding: 15px;
+    position: relative;
+    
+}
+#cart{
+    border: solid rgb(0, 0, 0);
+    border-radius: 20px;
+    padding: 3px;
+    box-shadow: 1px 1px 10px;
+}
+h2{
+    font-family: monospace;
+    justify-self: center;
+    color: aqua;
+    border: rgb(2, 172, 172) solid 5px;
+    border-radius: 10px ;
+    padding: 10px;
+    box-shadow: cyan 1px 1px 20px;
+    position: relative;
+    top: 10px;
+}
+.products{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.macbook{
+    margin: 20px;
+    background-color: #454e4e;
+    height: 200px;
+    width: 300px;
+    overflow: hidden;
+    border: rgb(27, 36, 39) solid 6px;
+    border-radius: 10px;
+    box-shadow: #0bdaff 1px 1px 20px;
+    transition: 0.3s;
+}
+.macbook:hover{
+    scale: 1.1;
+}
+.macbook h3{
+    position: relative;
+    bottom: 8px;
+    left: 20px;
+    color: rgb(255, 255, 255);
+    
+}
+.macbook h3:hover{
+    color: blue;
+}
+.macbook a{
+    position: relative;
+    bottom: 40px;
+    left: 200px;
+    text-decoration: none;
+    color: #0bdaff;
+    font-weight: 800;
+}
+a:hover{
+    color: darkblue;
+}
+.mac-img{
+    height: 80%;
+    width: 100%;
+}
